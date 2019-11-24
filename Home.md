@@ -46,4 +46,3 @@ for(i in 1:length(table)) {
      table.list = append(table.list, list(text))
 }
 table.list
-
