@@ -44,6 +44,6 @@ for(i in 1:length(table)) {
      text <- gsub("(\r)(\n)(\t)*", "", text)  
      text <- gsub("(\t)*", "", text)  
      table.list = append(table.list, list(text))
- }
- table.list
+}
+table.list
 
